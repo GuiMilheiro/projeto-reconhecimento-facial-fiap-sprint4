@@ -1,0 +1,27 @@
+# Arquivos Python temporários
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ambiente Virtual (se você usar venv, conda, etc.)
+venv/
+env/
+*/venv/
+*/env/
+.venv/
+
+# Arquivos de IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs e Dados Gerados (ajuste se necessário)
+*.log
+data/ # Se quiser ignorar o banco de dados SQLite
+# dataset/ # Descomente se NÃO quiser enviar as imagens de treino
+
+# Outros
+.DS_Store
+Thumbs.db
